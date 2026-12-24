@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hey, I'm Vivek Satloniya
 
-<!--
-**senpai60/senpai60** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer building **AI-powered tools**, **desktop apps**, and **clean web products** with TypeScript, React, Node.js, and Electron.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### What I'm Building
+- **[Phrasa](https://github.com/senpai60/phrasa)** — Minimal local-first Electron app for learning 5 words a day with Gemini-generated dialogues, a Red Light / Green Light speaking arena, and Microsoft Neural TTS.
+- Always experimenting with AI developer tooling, MERN ecosystems, and real-time apps.
+
+#### Tech Stack
+- **Frontend:** React, TypeScript, Vite, CSS
+- **Backend & Desktop:** Node.js, Express, Electron, MongoDB
+- **AI & Tooling:** Gemini API (`@google/genai`), Neural TTS, Git, VS Code
+
+#### Highlights
+- 1,100+ contributions in 2026
+- Contributing across `@MiidayStudio-org`, `@openfresno`, and `brutcode-work`
+
+---
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=senpai60&show_icons=true&theme=dark&hide_border=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=senpai60&layout=compact&theme=dark&hide_border=true" height="150" alt="Top Languages" />
+</p>
