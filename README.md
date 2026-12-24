@@ -20,6 +20,6 @@ Full-stack developer building **AI-powered tools**, **desktop apps**, and **clea
 ---
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=senpai60&show_icons=true&include_all_commits=true&theme=dark&hide_border=true" height="150" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=senpai60&theme=dark&hide_border=true" height="150" alt="GitHub Streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=senpai60&layout=compact&theme=dark&hide_border=true" height="150" alt="Top Languages" />
 </p>
