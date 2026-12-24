@@ -1,21 +1,32 @@
-### Hey, I'm Vivek Satloniya
+### Vivek Satloniya
 
-Full-stack developer building **AI-powered tools**, **desktop apps**, and **clean web products** with TypeScript, React, Node.js, and Electron.
+Full-stack engineer building **AI-powered products**, **real-time systems**, and **minimal desktop apps**.  
+No noise. Just sharp code, solid architecture, and fast interfaces.
 
 ---
 
-#### What I'm Building
-- **[Phrasa](https://github.com/senpai60/phrasa)** — Minimal local-first Electron app for learning 5 words a day with Gemini-generated dialogues, a Red Light / Green Light speaking arena, and Microsoft Neural TTS.
-- Always experimenting with AI developer tooling, MERN ecosystems, and real-time apps.
+#### Currently Building
+- **[Phrasa](https://github.com/senpai60/phrasa)** — Local-first Electron desktop app for daily vocabulary mastery with Gemini-generated dialogues, a Red Light / Green Light speaking arena, and Microsoft Neural TTS.
+- Real-time developer ecosystems, AI tooling, and scalable MERN/TypeScript applications.
 
-#### Tech Stack
-- **Frontend:** React, TypeScript, Vite, CSS
-- **Backend & Desktop:** Node.js, Express, Electron, MongoDB
-- **AI & Tooling:** Gemini API (`@google/genai`), Neural TTS, Git, VS Code
+#### Tech Arsenal
+
+| Layer | Stack |
+| :--- | :--- |
+| **Frontend** | React · TypeScript · Vite · Redux Toolkit · TanStack Query · Tailwind CSS · shadcn/ui · Chakra UI |
+| **Backend & Real-Time** | Node.js · Express · Electron (`contextBridge` IPC, `safeStorage`) · Socket.IO · WebSockets · REST APIs |
+| **Databases** | PostgreSQL · MongoDB · SQLite · Vector Databases |
+| **AI & Voice** | Gemini API (`@google/genai`) · Microsoft Neural TTS (`msedge-tts`) · Prompt Engineering · Vector Search |
+| **Infra & Engineering** | Kubernetes (K8s) · Git · Automated Testing · CI/CD · ESLint · TypeScript Strict Mode |
+
+#### System Design & Architecture
+- Scalable backend design · Caching strategies · Event-driven & real-time messaging
+- API rate limiting · Auth & local secret encryption · Database indexing, modeling & schema evolution
+- Clean feature-sliced architecture · Performance optimization
 
 #### Highlights
-- 1,100+ contributions in 2026
-- Contributing across `@MiidayStudio-org`, `@openfresno`, and `brutcode-work`
+- **1,100+ contributions** in 2026
+- Building & contributing across **`@MiidayStudio-org`**, **`@openfresno`**, and **`brutcode-work`**
 
 ---
 
